@@ -28,4 +28,5 @@ Script em **VBScript (Benner)** desenvolvido para gerar relatórios HTML e envi�
 
 ## 📧 Contato
 👨‍💻 Desenvolvido por **Deivid Brito**  
-📬 [linkedin.com/in/deividbrito](https://linkedin.com/in/britodeiv)
+📬 [linkedin.com/in/britodeiv](https://linkedin.com/in/britodeiv)
+
